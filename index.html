@@ -4,17 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+    <link rel="stylesheet" href="style/styles.css">
 </head>
 <body>
-    <h1>Login</h1>
+    <main class="container">
+        <div class="brand">
+            <div class="logo" aria-hidden></div>
+            <h1>Welcome back</h1>
+        </div>
 
-    <form id="form">
-        <input type="email" id="email" placeholder="Email">
-        <input type="password" id="password" placeholder="Password">
-        <button type="submit">Login</button>
-    </form>
+        <h1>Login</h1>
 
-    <a href="/register.html">Not a user?</a>
-    <script type="module" src="script/login.js"></script>
+        <form id="form">
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Password">
+            <button type="submit">Login</button>
+        </form>
+
+        <a class="small-link" href="register.html">Not a user?</a>
+        <script type="module" src="script/login.js"></script>
+    </main>
 </body>
 </html>
